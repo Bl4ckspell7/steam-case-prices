@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:23:36.197339+00:00",
+  "updated_at": "2026-12-24T17:55:30.757856+00:00",
   "prices": [
     {
       "name": "10 Year Birthday Sticker Capsule",
@@ -20,10 +20,10 @@
     {
       "name": "AUG | Eye of Zapems (Minimal Wear)",
       "id": null,
-      "median_price": "4,26€",
-      "lowest_price": "3,93€",
-      "volume": "13",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "median_price": "3,77€",
+      "lowest_price": "3,85€",
+      "volume": "15",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "AUG | Navy Murano (Factory New)",
@@ -84,10 +84,10 @@
     {
       "name": "Berlin 2019 Returning Challengers Autograph Capsule",
       "id": "G18B2243004",
-      "median_price": "1,17€",
+      "median_price": "1,13€",
       "lowest_price": null,
-      "volume": "49",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "47",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "CS20 Case",
@@ -116,10 +116,10 @@
     {
       "name": "CS:GO Weapon Case",
       "id": "G18A11F3004",
-      "median_price": "104,43€",
+      "median_price": "105,96€",
       "lowest_price": null,
-      "volume": "43",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "60",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "CS:GO Weapon Case 2",
@@ -148,10 +148,10 @@
     {
       "name": "CZ75-Auto | Syndicate (Field-Tested)",
       "id": null,
-      "median_price": "4,89€",
-      "lowest_price": "5,48€",
-      "volume": "6",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "median_price": "4,56€",
+      "lowest_price": "5,20€",
+      "volume": "2",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Chroma 2 Case",
@@ -180,10 +180,10 @@
     {
       "name": "Clutch Case",
       "id": "G18F7223004",
-      "median_price": "0,45€",
+      "median_price": "0,46€",
       "lowest_price": null,
-      "volume": "5,250",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "6,041",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Cologne 2026 Viewer Pass",
@@ -212,10 +212,10 @@
     {
       "name": "Danger Zone Case",
       "id": "G18C4233004",
-      "median_price": "1,15€",
+      "median_price": "1,14€",
       "lowest_price": null,
-      "volume": "7,631",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "8,787",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Dreams & Nightmares Case",
@@ -244,10 +244,10 @@
     {
       "name": "Dual Berettas | Oil Change (Minimal Wear)",
       "id": null,
-      "median_price": "0,60€",
+      "median_price": null,
       "lowest_price": "0,66€",
-      "volume": "1",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": null,
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Espionage Sticker Capsule",
@@ -276,10 +276,10 @@
     {
       "name": "Fever Case",
       "id": "G18DF363004",
-      "median_price": "0,66€",
+      "median_price": "0,65€",
       "lowest_price": null,
-      "volume": "29,599",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "32,123",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Fracture Case",
@@ -308,10 +308,10 @@
     {
       "name": "Gamma Case",
       "id": "G188C213004",
-      "median_price": "3,11€",
+      "median_price": "3,15€",
       "lowest_price": null,
-      "volume": "2,851",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "3,228",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Gift Package",
@@ -340,10 +340,10 @@
     {
       "name": "Halo Capsule",
       "id": "G18F5233004",
-      "median_price": "0,85€",
+      "median_price": "0,86€",
       "lowest_price": null,
-      "volume": "61",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "68",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Horizon Case",
@@ -373,9 +373,9 @@
       "name": "MP5-SD | Acid Wash (Battle-Scarred)",
       "id": null,
       "median_price": "0,71€",
-      "lowest_price": "1,10€",
-      "volume": "7",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "lowest_price": "0,81€",
+      "volume": "5",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "MP5-SD | Acid Wash (Factory New)",
@@ -404,10 +404,10 @@
     {
       "name": "MP9 | Army Sheen (Factory New)",
       "id": null,
-      "median_price": "0,98€",
+      "median_price": "0,95€",
       "lowest_price": "0,96€",
-      "volume": "8",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "21",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Negev | Infrastructure (Factory New)",
@@ -436,10 +436,10 @@
     {
       "name": "Operation Broken Fang Case",
       "id": "G18ED243004",
-      "median_price": "6,08€",
+      "median_price": "5,61€",
       "lowest_price": null,
-      "volume": "717",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "694",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Operation Broken Fang Premium Pass",
@@ -468,10 +468,10 @@
     {
       "name": "Operation Riptide Case",
       "id": "G18B6253004",
-      "median_price": "8,36€",
+      "median_price": "8,20€",
       "lowest_price": null,
-      "volume": "247",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "369",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Operation Riptide Premium Pass",
@@ -502,8 +502,8 @@
       "id": "G18DB203004",
       "median_price": "3,23€",
       "lowest_price": null,
-      "volume": "1,280",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "1,155",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "P90 | Storm (Minimal Wear)",
@@ -534,8 +534,8 @@
       "id": "G189F263004",
       "median_price": "1,96€",
       "lowest_price": null,
-      "volume": "200",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "243",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Paris 2023 Challengers Autograph Capsule",
@@ -564,10 +564,10 @@
     {
       "name": "Paris 2023 Contenders Autograph Capsule",
       "id": "G18A6263004",
-      "median_price": "0,06€",
+      "median_price": "0,09€",
       "lowest_price": null,
-      "volume": "1,638",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "1,497",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Paris 2023 Contenders Sticker Capsule",
@@ -596,10 +596,10 @@
     {
       "name": "Paris 2023 Legends Sticker Capsule",
       "id": "G189A263004",
-      "median_price": "0,10€",
+      "median_price": "0,09€",
       "lowest_price": null,
-      "volume": "11,149",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "9,583",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Paris 2023 Mirage Souvenir Package",
@@ -630,8 +630,8 @@
       "id": "G18A3263004",
       "median_price": "2,35€",
       "lowest_price": null,
-      "volume": "80",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "69",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Paris 2023 Viewer Pass",
@@ -660,10 +660,10 @@
     {
       "name": "Prisma Case",
       "id": "G18F6233004",
-      "median_price": "1,18€",
+      "median_price": "1,21€",
       "lowest_price": null,
-      "volume": "6,821",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "7,611",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Recoil Case",
@@ -724,10 +724,10 @@
     {
       "name": "SG 553 | Candy Apple (Field-Tested)",
       "id": null,
-      "median_price": "3,19€",
-      "lowest_price": "3,62€",
-      "volume": "6",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "median_price": "3,65€",
+      "lowest_price": "3,42€",
+      "volume": "2",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Sawed-Off | Jungle Thicket (Factory New)",
@@ -756,10 +756,10 @@
     {
       "name": "Shanghai 2024 Viewer Pass + 3 Souvenir Tokens",
       "id": "G18E2263004",
-      "median_price": "15,04€",
+      "median_price": "17,01€",
       "lowest_price": null,
       "volume": "1",
-      "updated_at": "2026-12-14T02:38:44.218108+00:00"
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Shattered Web Case",
@@ -790,8 +790,8 @@
       "id": "G18B3223004",
       "median_price": "3,00€",
       "lowest_price": null,
-      "volume": "4,591",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "4,834",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Spectrum Case",
@@ -820,10 +820,10 @@
     {
       "name": "StatTrak™ MP9 | Airlock (Factory New)",
       "id": null,
-      "median_price": "50,65€",
+      "median_price": null,
       "lowest_price": "50,23€",
-      "volume": "1",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": null,
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "StatTrak™ USP-S | Black Lotus (Minimal Wear)",
@@ -884,10 +884,10 @@
     {
       "name": "Sticker | FURIA (Holo) | 2020 RMR",
       "id": "G18B90930046205080010A625",
-      "median_price": "0,19€",
+      "median_price": "0,22€",
       "lowest_price": null,
-      "volume": "103",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "496",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Sticker | FURIA (Holo) | Antwerp 2022",
@@ -948,10 +948,10 @@
     {
       "name": "Sticker | North (Holo) | 2020 RMR",
       "id": "G18B909300462050800108625",
-      "median_price": "0,27€",
+      "median_price": "0,30€",
       "lowest_price": null,
-      "volume": "24",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "125",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Sticker | Spirit (Holo) | 2020 RMR",
@@ -1012,10 +1012,10 @@
     {
       "name": "The Boardroom Sticker Capsule",
       "id": "G18B0253004",
-      "median_price": "0,75€",
+      "median_price": "0,76€",
       "lowest_price": null,
-      "volume": "16",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "14",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "Warhammer 40,000 Sticker Capsule",
@@ -1044,10 +1044,10 @@
     {
       "name": "XM1014 | Charter (Factory New)",
       "id": null,
-      "median_price": "1,01€",
+      "median_price": "1,02€",
       "lowest_price": "0,99€",
-      "volume": "3",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "5",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "XM1014 | Monster Melt (Minimal Wear)",
@@ -1076,10 +1076,10 @@
     {
       "name": "eSports 2014 Summer Case",
       "id": "G18B31F3004",
-      "median_price": "12,25€",
+      "median_price": "11,91€",
       "lowest_price": null,
-      "volume": "96",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "volume": "78",
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     },
     {
       "name": "★ Bloodhound Gloves | Charred (Field-Tested)",
@@ -1111,7 +1111,7 @@
       "median_price": "345,43€",
       "lowest_price": "345,00€",
       "volume": "1",
-      "updated_at": "2026-12-24T02:55:06.308546+00:00"
+      "updated_at": "2026-12-24T17:55:30.757856+00:00"
     }
   ]
 }
